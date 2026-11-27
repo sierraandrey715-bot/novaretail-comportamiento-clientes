@@ -62,4 +62,4 @@ Responder para el equipo de **Crecimiento y retención**:
 ```text
 .
 ├── README.md
-└── novaretail_comportamiento_clientes_2024.ipynb
+└── Projecto-NovaRetail.ipynb
