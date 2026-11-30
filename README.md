@@ -1,4 +1,7 @@
 ![Dashboard comercial de NovaRetail](Nova_retail.png)
+
+├── README.md
+└── Projecto-NovaRetail.ipynb
 # Explorando factores de comportamiento en NovaRetail+
 
 Análisis exploratorio y correlacional sobre los datos de comportamiento de clientes de **NovaRetail+** al cierre de 2024, orientado a identificar qué variables tienen mayor asociación con el **ingreso anual generado** (`ingreso_anual`).
@@ -60,10 +63,6 @@ Responder para el equipo de **Crecimiento y retención**:
 
 ## Estructura del repositorio
 
-```text
-.
-├── README.md
-└── Projecto-NovaRetail.ipynb
 
 ## ⚙️ Cómo ejecutar este proyecto y acceder a los datos
 
