@@ -1,3 +1,4 @@
+![Dashboard comercial de NovaRetail](Nova_retail.png)
 # Explorando factores de comportamiento en NovaRetail+
 
 Análisis exploratorio y correlacional sobre los datos de comportamiento de clientes de **NovaRetail+** al cierre de 2024, orientado a identificar qué variables tienen mayor asociación con el **ingreso anual generado** (`ingreso_anual`).
